@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Dr. Khanna’s Dental Worlld</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0E2E27">
+  <link rel="icon" href="/dr-khannas-dental-worlld/assets/favicon.svg" type="image/svg+xml">
+  <style>
+    @font-face { font-family: "Fraunces"; src: url("/dr-khannas-dental-worlld/assets/fonts/Fraunces-normal.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
+    @font-face { font-family: "Fraunces"; src: url("/dr-khannas-dental-worlld/assets/fonts/Fraunces-italic.woff2") format("woff2"); font-weight: 300 900; font-style: italic; font-display: swap; }
+    @font-face { font-family: "Manrope"; src: url("/dr-khannas-dental-worlld/assets/fonts/Manrope.woff2") format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
+    :root { --ink: #0E2E27; --cream: #F6F0E4; --marigold: #F2A33A; --coral: #E45C3B; --muted: #5B6B64; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      display: grid; place-items: center; min-height: 100svh; padding: 28px;
+      background:
+        radial-gradient(900px 520px at 88% -10%, rgba(242, 163, 58, .3), transparent 60%),
+        radial-gradient(700px 480px at -5% 105%, rgba(228, 92, 59, .18), transparent 60%),
+        var(--cream);
+      color: var(--ink); font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { width: min(100%, 680px); text-align: center; }
+    .mark { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 34px; text-decoration: none; color: inherit; }
+    .mark__dot { width: 34px; height: 34px; border-radius: 50%; background: var(--coral); position: relative; flex: none; }
+    .mark__dot::after { content: ""; position: absolute; inset: 9px -5px; border: 2.5px solid var(--ink); border-radius: 50%; transform: rotate(-22deg); }
+    .mark strong { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 1.12rem; letter-spacing: -.01em; line-height: 1.1; text-align: left; }
+    .mark small { display: block; font-family: "Manrope", sans-serif; font-weight: 700; font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
+    .code { font: 800 .74rem/1 "Manrope", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: #B23E22; margin: 0 0 16px; }
+    h1 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: clamp(2.3rem, 7vw, 4rem); line-height: 1.02; letter-spacing: -.035em; margin: 0 0 18px; text-wrap: balance; }
+    h1 em { font-style: italic; color: var(--coral); }
+    p.lead { font-size: clamp(1rem, 2.4vw, 1.1rem); line-height: 1.65; color: var(--muted); max-width: 46ch; margin: 0 auto 30px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; border-radius: 999px; font: 700 .95rem/1 "Manrope", sans-serif; text-decoration: none; transition: transform .2s ease, background .2s ease, color .2s ease; }
+    .btn--primary { background: var(--ink); color: var(--cream); }
+    .btn--primary:hover { background: #16443a; transform: translateY(-2px); }
+    .btn--ghost { border: 1.5px solid rgba(14, 46, 39, .3); color: var(--ink); background: rgba(255, 252, 246, .6); }
+    .btn--ghost:hover { border-color: var(--ink); background: #FFFCF6; transform: translateY(-2px); }
+    .btn:focus-visible, .mark:focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; }
+    .foot { margin-top: 38px; font-size: .86rem; color: var(--muted); line-height: 1.6; }
+    .foot a { color: var(--ink); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="mark" href="/dr-khannas-dental-worlld/" aria-label="Dr. Khanna’s Dental Worlld — home">
+      <span class="mark__dot" aria-hidden="true"></span>
+      <strong>Dr. Khanna’s Dental Worlld<small>Sector 35C · Chandigarh</small></strong>
+    </a>
+    <p class="code">404 · Page not found</p>
+    <h1>This page wandered off. <em>Your smile is still in safe hands.</em></h1>
+    <p class="lead">The page you were looking for isn’t here — but the clinic is. Head back to the home page, or simply call us and we’ll help you find what you need.</p>
+    <div class="actions">
+      <a class="btn btn--primary" href="/dr-khannas-dental-worlld/">Back to the home page</a>
+      <a class="btn btn--ghost" href="tel:+919888022104">Call +91 98880 22104</a>
+    </div>
+    <p class="foot">Open all 7 days, 9 AM – 9 PM<br>Ground Floor, 2104, Sector 35C, in front of Inner Market, Chandigarh 160022</p>
+  </main>
+</body>
+</html>

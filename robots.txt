@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://krishanaxd.github.io/dr-khannas-dental-worlld/sitemap.xml
